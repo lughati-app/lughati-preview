@@ -1,0 +1,139 @@
+/* Lughati design 13 - teal, white cards, quiet gold hairline */
+:root{
+--bg:#F1F8F7;
+--tx:#0B3B3A;
+--dim:#5B8280;
+--faint:#8FA9A6;
+--hair:#C9A24A;
+--hair2:#C9A24A;
+--v:#0F766E;
+--vd:rgba(15,118,110,.22);
+--lil:#CDEBE8;
+--teal:#0F766E;
+--ok:#0F766E;
+--warn:#C0503A;
+--card:#FFFFFF;
+--gold:#C9A24A;
+--ar:"Noto Naskh Arabic","Cairo","Segoe UI",Tahoma,sans-serif;
+--en:"Noto Sans Arabic","Space Grotesk","Segoe UI",sans-serif;
+}
+html,body{background:var(--bg)!important;color:var(--tx)!important}
+body{background:radial-gradient(90% 38% at 100% 0%,rgba(15,118,110,.06),transparent 70%),radial-gradient(70% 30% at 0% 100%,rgba(15,118,110,.05),transparent 70%),#F1F8F7 fixed!important}
+main{max-width:390px!important;padding:22px 20px 44px!important}
+h1,h2,h3,.ptitle,.wname,.hero h1,.q,.ar,.lvm b,.row .nm,.sm b{color:var(--tx)}
+/* ---- every framed surface: white, 1px gold hairline, 16 radius, soft teal shadow ---- */
+.ghost,.stat,.const,.row,.x,.lang,.opt,.lrow,.card,.wpts div,.lvstrip,.lvc,
+.tin,.slot,.chip,.tile,.wrow,.srch,.note,.lt,.cardword,.gcard,.lvc.lock,.lvc.soon{
+background:var(--card)!important;
+border:1px solid var(--gold)!important;
+border-radius:16px!important;
+box-shadow:0 4px 14px rgba(15,118,110,.10)!important;
+color:var(--tx)!important;
+}
+.row,.lrow,.lvstrip{border-inline-start:1px solid var(--gold)!important}
+/* icon tiles inside rows: pale teal, 10 radius */
+.si,.row .ti,.lrow .si,.lrow.gate .si{background:var(--lil)!important;color:var(--v)!important;border-radius:10px!important;box-shadow:none!important}
+.si,.lrow.gate .si{width:36px!important;height:36px!important}
+.row .ti{width:36px!important;height:36px!important}
+/* progress bars: 5px, pale track, teal fill */
+.row .bar,.lvm .bar,.sbar .bar{height:5px!important;background:var(--lil)!important;border-radius:9px!important}
+.row .bar i,.lvm .bar i,.sbar .bar i{background:var(--v)!important}
+.sbar .bar{height:8px!important}
+/* ---- primary actions: teal, white, 12 radius, no offset shadow ---- */
+.cta,.play,.mic,.seg button.on,.bdg,.bigbdg,.lt.on,.sw.on{
+background:var(--v)!important;color:#fff!important;border-color:var(--v)!important;
+box-shadow:0 4px 14px rgba(15,118,110,.18)!important;
+}
+.cta{border-radius:12px!important;height:56px!important;font-size:17px!important}
+.cta:active,.play:active,.opt:active,.lvc:active:not([disabled]){transform:translateY(2px)!important;box-shadow:0 2px 8px rgba(15,118,110,.16)!important}
+.cta.danger{background:var(--warn)!important;box-shadow:0 4px 14px rgba(192,80,58,.18)!important}
+.play,.mic{border-radius:16px!important}
+.bdg{border-radius:12px!important;box-shadow:0 4px 14px rgba(15,118,110,.14)!important;border:1px solid var(--gold)!important}
+.ghost{border:1px solid var(--gold)!important;color:var(--tx)!important;box-shadow:0 4px 14px rgba(15,118,110,.10)!important}
+.ghost:active,.lrow:active,.lrow.on,.lvstrip:active,.lvc:active{background:#F7FCFB!important}
+.ghost.danger{color:var(--warn)!important}
+.opt{box-shadow:0 4px 14px rgba(15,118,110,.10)!important}
+.opt.good{background:#E8F7F4!important;border-color:var(--v)!important;box-shadow:0 4px 14px rgba(15,118,110,.14)!important;color:#0B3B3A!important}
+.opt.bad{background:#FBEDEA!important;border-color:#E2A695!important;box-shadow:0 4px 14px rgba(192,80,58,.10)!important;color:#8E3A28!important}
+/* ---- hero ring: 116px, real progress ---- */
+.ring{width:116px!important;height:116px!important;margin:0 auto 14px!important}
+.ring circle{stroke-width:11!important}
+.ring .bg{stroke:var(--lil)!important}
+.ring .fg{stroke:var(--v)!important}
+.ring .n{font-size:32px!important;font-family:var(--en)!important;font-weight:600!important;color:var(--tx)!important;line-height:1!important}
+.ring .l{font-size:11.5px!important;margin-top:4px!important;color:var(--dim)!important}
+.done .ring .n{font-size:34px!important}
+.hero{padding:2px 0 4px!important}
+.hero h1{font-size:19px!important;font-weight:700!important}
+.hero p{font-size:13.5px!important;color:var(--dim)!important}
+/* ---- 3 stat columns ---- */
+.stats{gap:10px!important;margin:22px 0 4px!important}
+.stat{padding:12px 4px!important;border-radius:16px!important}
+.stat b{font-size:26px!important;color:var(--v)!important;font-weight:600!important}
+.stat span{font-size:11px!important;color:var(--dim)!important;margin-top:5px!important}
+/* ---- cards + sections ---- */
+.const{border-radius:16px!important;padding:12px 12px 6px!important}
+.const .cl{stroke:var(--lil)!important}
+.const g svg path{fill:#EAF5F3!important;stroke:#B9DCD7!important}
+.const g.lit path{fill:var(--v)!important;stroke:var(--v)!important;filter:none!important}
+.const g.tod:not(.lit) path{stroke:var(--v)!important}
+.chead b{color:var(--v)!important}
+.sec{margin:24px 0 4px!important}
+.card{border-radius:16px!important;padding:4px 14px!important}
+.srow{border-bottom:1px solid rgba(201,162,74,.55)!important}
+.srow:last-child{border:0!important}
+.foot{border-top:1px dashed var(--gold)!important}
+.meaning{border-top:1px dashed var(--gold)!important}
+.meaning b{color:var(--v)!important}
+/* ---- level chips: 3x2 grid of framed chips ---- */
+.lvlist{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:10px!important;margin-top:8px!important}
+.lvc{flex-direction:column!important;align-items:flex-start!important;gap:8px!important;padding:12px!important;border-radius:16px!important;box-shadow:0 4px 14px rgba(15,118,110,.10)!important}
+.lvc.cur{border-color:var(--gold)!important;box-shadow:0 4px 16px rgba(15,118,110,.16)!important}
+.lvc.lock,.lvc.soon{background:#F7FCFB!important;box-shadow:none!important}
+.lvc .lvm{gap:2px!important}
+.lvc .lvm b{font-size:15px!important}
+.lvc .lvm small,.lvc .lvm span,.lvc .lvm em{font-size:11px!important;color:var(--dim)!important}
+.lvc>.ic{display:none!important}
+.lvstrip{border-radius:16px!important}
+/* ---- lesson screen ---- */
+.en{background:var(--card)!important;border:1px solid var(--gold)!important;border-radius:16px!important;transform:none!important;box-shadow:0 4px 14px rgba(15,118,110,.10)!important;font-family:var(--en)!important;color:var(--tx)!important}
+.en mark{color:var(--v)!important;border-bottom:4px solid var(--lil)!important}
+.blank{border-bottom:3px solid var(--v)!important}
+.ar{color:var(--tx)!important}
+.scene .ic{color:var(--v)!important}
+.sbar .x,.x{border-radius:12px!important}
+.lang{border-radius:12px!important;height:42px!important}
+.mic:before,.mic:after{border:2px solid var(--lil)!important}
+@keyframes pulse{50%{transform:scale(1.04);box-shadow:0 4px 14px rgba(15,118,110,.18),0 0 0 20px rgba(15,118,110,.10)!important}}
+.fb.good{color:var(--v)!important}
+.fb.bad{color:var(--warn)!important}
+/* ---- settings / welcome / states ---- */
+.sw{background:#D7E7E4!important;border:1px solid var(--gold)!important}
+.sw i{background:#fff!important;box-shadow:0 2px 6px rgba(15,118,110,.18)!important}
+.sw.on{background:var(--v)!important;border-color:var(--v)!important}
+.seg button{border:1px solid var(--gold)!important;border-radius:12px!important;color:var(--dim)!important}
+.seg button.on{border-color:var(--v)!important;color:#fff!important}
+.wlat{color:var(--v)!important}
+.sico{background:var(--lil)!important;color:var(--v)!important;box-shadow:0 4px 14px rgba(15,118,110,.12)!important;border-radius:16px!important}
+.sico.ok{background:#E8F7F4!important;color:var(--v)!important}
+.sico.warn{background:#FBEDEA!important;color:var(--warn)!important}
+.bigmark .logo{filter:none!important;border-radius:16px!important}
+.logo{filter:none!important}
+.lrow .lg,.lvm em,.link,.chead b,.lrow>.ic,.lvstrip>.ic,#chg>.ic,.wpts .ic{color:var(--v)!important}
+.tin,.slot,.chip,.tile,.wrow,.srch,.note,.lt,.cardword,.gcard{color:var(--tx)!important}
+*{scrollbar-color:rgba(15,118,110,.25) transparent}
+::selection{background:rgba(15,118,110,.16)}
+
+/* quick-action tiles: six across, keep one row */
+.tiles{grid-template-columns:repeat(6,1fr)!important;gap:6px!important;margin:16px 0 4px!important}
+.tile{padding:10px 2px!important;font-size:10px!important;gap:5px!important;border-radius:16px!important;font-family:var(--ar)!important;color:var(--tx)!important}
+.tile .ic{width:18px!important;height:18px!important;color:var(--v)!important}
+
+/* lesson: exactly one speed control, tucked beside the play button */
+.meaning .ab.sl{display:none!important}
+.playrow{margin-top:14px!important;gap:10px!important}
+.play{margin:0!important;width:64px!important;height:64px!important;border-radius:16px!important}
+.playslow{border:1px solid var(--gold)!important;background:#fff!important;color:var(--v)!important;height:44px!important;border-radius:12px!important;box-shadow:0 4px 14px rgba(15,118,110,.10)!important;font-family:var(--en)!important}
+.meaning{justify-content:center!important;gap:10px!important;margin-top:14px!important;padding:12px 4px 0!important;border-top:1px dashed var(--gold)!important}
+.meaning .au{margin-inline-start:0!important;gap:6px!important}
+.meaning .ab{border:1px solid var(--gold)!important;background:#fff!important;color:var(--v)!important;width:32px!important;height:32px!important}
