@@ -1,0 +1,9 @@
+/* Lughati previous look - light violet (deploys 50-54). Kept for rollback.
+   To restore: in index.html remove the <style> block that starts with
+   "/* Lughati design 13 - teal" and restore these root values plus the body rule. */
+:root{
+--bg:#F6F3FF;--tx:#241A38;--dim:#6d6488;--faint:#a79fc0;
+--hair:rgba(91,61,245,.14);--hair2:rgba(91,61,245,.3);
+--v:#5B3DF5;--vd:#3b25b5;--lil:#E4DBFF;--teal:#00C2A8;--ok:#008f7c;--warn:#d9583a;--card:#fff;
+--ar:"Cairo","Segoe UI",Tahoma,sans-serif;--en:"Space Grotesk","Segoe UI",sans-serif}
+body{background:radial-gradient(90% 40% at 100% 0%,rgba(91,61,245,.10),transparent 70%),radial-gradient(70% 30% at 0% 100%,rgba(0,194,168,.10),transparent 70%),#F6F3FF fixed}
