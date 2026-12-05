@@ -1,6 +1,7 @@
 /* Lughati service worker - shell + content cache */
-var VER = 'lughati-63';
-var SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+var VER = 'lughati-71';
+var SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png',
+  './data/7-app71.js', './data/1-f1.woff2', './data/2-f2.woff2', './data/3-f3.woff2', './data/4-f4.woff2', './data/5-f5.woff2', './data/6-f6.woff2'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
