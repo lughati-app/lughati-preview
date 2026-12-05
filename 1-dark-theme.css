@@ -1,0 +1,68 @@
+/* Lughati dark theme, parked 2026-12-05 after Mohamed said it does not suit the site. Not referenced by index.html. To re-enable: append this file inside the <style> block of the index and recolour the logo svg. */
+/* Lughati dark theme - deep black, cards a slightly lighter black, faint white glow */
+:root{
+--bg:#060607;
+--tx:#f5f5f7;
+--dim:#a0a0ab;
+--faint:#6e6e7a;
+--hair:rgba(255,255,255,.08);
+--hair2:rgba(255,255,255,.18);
+--card:#101014;
+--lil:rgba(255,255,255,.10);
+--v:#111116;
+--vd:rgba(255,255,255,.10);
+--teal:#2ee6c8;
+--ok:#28c79c;
+--warn:#ff7057;
+--lil-b:#141419;
+}
+html{background:#060607!important}
+body{
+color:var(--tx)!important;
+background:
+radial-gradient(78% 44% at 50% -8%,rgba(255,255,255,.14),transparent 64%),
+radial-gradient(60% 38% at 100% 102%,rgba(255,255,255,.05),transparent 66%),
+#060607 fixed!important;
+}
+/* ---- surfaces: cards a slightly lighter black ---- */
+.ghost,.stat,.const,.row,.x,.lang,.opt,.lrow,.card,.sw i,.seg button,.wpts div,
+.lvstrip,.lvc,.tin,.slot,.chip,.tile,.wrow,.srch,.note,.lt,.cardword,.gcard,.missed em{
+background:#101014!important;
+border-color:rgba(255,255,255,.09)!important;
+color:var(--tx)!important;
+}
+/* faint white glow on the cards instead of the flat offset shadow */
+.ghost,.stat,.const,.row,.opt,.lrow,.lvstrip,.lvc,.card,.chip,.tile,.wrow,.lt,
+.cardword,.gcard,.x,.lang,.slot,.tin,.srch,.note{
+box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 10px 30px rgba(0,0,0,.65),0 0 32px rgba(255,255,255,.06)!important;
+}
+.row,.lrow,.lvstrip{border-inline-start:8px solid rgba(255,255,255,.32)!important}
+/* ---- primary actions: dark surface with a white glow ---- */
+.cta,.play,.mic,.seg button.on,.bdg,.bigbdg,.lt.on{
+background:#15151a!important;
+color:#fff!important;
+border-color:rgba(255,255,255,.18)!important;
+box-shadow:0 0 0 1px rgba(255,255,255,.16),0 0 26px rgba(255,255,255,.16),0 12px 34px rgba(0,0,0,.75)!important;
+}
+.cta{font-weight:800}
+/* ---- text tints that were dark-on-white ---- */
+.srch,.note,.tile,.gcard,.wrow,.lt,.x,.lang,.missed em,.seg button{color:var(--tx)!important}
+.lt{color:#e9e9ef!important}
+.missed em{color:#fff!important}
+.bdg,.bigbdg{color:#fff!important}
+/* violet tints left over -> neutral white tints */
+.srch,.note{border-color:rgba(255,255,255,.14)!important}
+.tile,.gcard,.wrow,.cardword,.lt{box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 10px 26px rgba(0,0,0,.6),0 0 26px rgba(255,255,255,.055)!important}
+.sw{background:#1b1b21!important;border-color:rgba(255,255,255,.10)!important}
+.sw i{background:#f2f2f5!important;box-shadow:0 0 14px rgba(255,255,255,.35)!important}
+/* semantic feedback stays, tuned for black */
+.ok,.good{color:var(--ok)!important}
+.bad,.warn{color:var(--warn)!important}
+/* hairline separators + scrollbars */
+*{scrollbar-color:rgba(255,255,255,.18) transparent}
+::selection{background:rgba(255,255,255,.18)}
+
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,.16);border-radius:8px}
+::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,.26)}
